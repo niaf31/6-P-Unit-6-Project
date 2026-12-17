@@ -11,9 +11,10 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
-  
 
-  
+fill(248, 30, 134,0)
+rect(100, 41, 200, 315)
+rect(140, 20, 50,101)
 
 }
 
