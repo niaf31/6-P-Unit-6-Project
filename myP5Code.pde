@@ -1,7 +1,7 @@
 //🟢Setup Procedure - Runs Once to Set The Canvas
 void setup() {
     size(400, 400); 
-    background(200,220,220);
+    background(300,220,220);
 }
 
 
@@ -11,11 +11,22 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Project Goes Here
-
-fill(248, 30, 134,0)
+//phone background
+fill(248, 30, 134,)
 rect(100, 41, 200, 315)
-rect(140, 20, 50,101)
 
+//screen
+fill(0,0,0)
+rect(115, 130, 170, 90)
+
+//logo
+fill(191,191,191)
+ellipse(200, 270, 45, 40)
+
+//phone seperator
+fill(110,105,107,)
+ellipse(200, 320, 200, 10)
+ellipse(200, 40, 200, 15)
 }
 
 //🟡Extra FUN Features Ms. Hall Added
@@ -53,4 +64,3 @@ void keyPressed(){
     fillB = 0;
   }
 }
-
